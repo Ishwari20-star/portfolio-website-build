@@ -37,7 +37,7 @@ export function SiteFooter() {
             ))}
           </ul>
           <p className="font-mono text-xs text-background/60">
-            © {new Date().getFullYear()} Elena Marsh · Lisbon, PT
+            Built with v0, run from my own terminal
           </p>
         </div>
       </div>
